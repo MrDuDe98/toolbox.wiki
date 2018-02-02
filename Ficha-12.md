@@ -1,1 +1,1 @@
-p
+JavaScript (JS) é uma linguagem de programação compilada JIT ou interpretada simples com funções de primeira classe. Embora seja mais conhecida coma a linguagem de scripting para as páginas da Web, muitos ambientes de não navegador (inglês) também o utilizam, tais como Node.js, Apache CouchDB e Adobe Acrobat. JavaScript é uma linguagem dinâmica, Programação baseada em protótipo, multiparadigma, linguagem dinâmica, suporte de objeto orientado, imperativa, e estilos declarativos (por exemplo, programação funcional). 

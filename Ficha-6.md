@@ -1,1 +1,1 @@
-aa
+aprendemos a posicionar um flex item dentro do flexbox atraves das suas propriedades
